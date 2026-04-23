@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PaperlessOcr.Acl/PaperlessOcr.Acl.csproj" />
+  <Project Path="PaperlessOcr.Api/PaperlessOcr.Api.csproj" />
+</Solution>
