@@ -1,0 +1,8 @@
+services:
+  webserver:
+    build:
+      context: ../../
+      dockerfile: Dockerfile
+    image: paperless-ngx-local
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
